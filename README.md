@@ -1,2 +1,0 @@
-# ted-e-diogao
-project?!
